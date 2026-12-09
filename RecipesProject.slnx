@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RecipesBL/RecipesBL.csproj" Id="e8f17777-e9ab-4679-a11f-119183c4c848" />
+  <Project Path="RecipesDAL/RecipesDAL.csproj" Id="9df0aa98-b6c8-4ab5-85a4-43037014beff" />
+  <Project Path="RecipesProject/RecipesProject.csproj" />
+  <Project Path="RecipesUI/RecipesUI.csproj" Id="28e78c31-f813-4b6c-b3ee-af4c427923d9" />
+</Solution>
